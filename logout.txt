@@ -1,1 +1,2 @@
 Logout feature started
+Logout session cleared
